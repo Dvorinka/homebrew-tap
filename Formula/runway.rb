@@ -1,32 +1,32 @@
 # Homebrew formula for the `runway` CLI. Publish to a tap repo
-# (Dvorinka/homebrew-tap) at release time; replace the sha256
-# placeholders with the digests of the v{version} release tarballs:
-#   curl -sL <url> | shasum -a 256
+# (Dvorinka/homebrew-tap) at release time; the sha256 values are the
+# digests of the matching v{version} GitHub release tarballs (the release
+# workflow verifies the versions stay in sync).
 class Runway < Formula
   desc "Runway — self-hosted deployment platform CLI"
   homepage "https://github.com/Dvorinka/runway"
-  version "0.2.0"
+  version "1.3.3"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/Dvorinka/runway/releases/download/v#{version}/runway-darwin-arm64.tar.gz"
-      sha256 "b96c36c7a08c7ccdae46bcb0731f59949cdbd171cdb6b88949a909728f126cd2"
+      sha256 "4c681e962c9e8d4233ef3e5639966df6af9ba7fdc7fc01aad8e9f95240957376"
     end
     on_intel do
       url "https://github.com/Dvorinka/runway/releases/download/v#{version}/runway-darwin-x64.tar.gz"
-      sha256 "0834120d965ea9d12c85e2401fbea04d25d04f447eb2bacf23440f26dcd51265"
+      sha256 "18db8982bbf0e93413f535e8ca7ba2eb33bc53dd3d26e0bd7f321dedf7715c9e"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/Dvorinka/runway/releases/download/v#{version}/runway-linux-arm64.tar.gz"
-      sha256 "e5f0dafacb09f0b222b66abfbc1ffdf7ff452efecbb008810002e2a085de0b5e"
+      sha256 "50575f1d33c3162bfd054d32ec6974226e7ea73f2cc640ca0b13db0a0dac0552"
     end
     on_intel do
       url "https://github.com/Dvorinka/runway/releases/download/v#{version}/runway-linux-x64.tar.gz"
-      sha256 "73827e1265d12521f463062a6af7b8a838e5fa439a1d71d88da48fa9ee70069a"
+      sha256 "57da86e37bc6361cd8743b8787696e8177e7cbea6c09b56d31df05a93cc54a90"
     end
   end
 
