@@ -9,22 +9,22 @@ class Kern < Formula
   on_macos do
     on_arm do
       url "https://github.com/Dvorinka/kern/releases/download/v#{version}/kern-v#{version}-darwin-arm64.tar.gz"
-      sha256 "31ddc8d3608966403422ece500716b1bb29e0f2da4baf32f4491137e8047937a"
+      sha256 "6df385c9b0cbf327cd74076f2f85376a77329345c7fbc649d185d5c3f1ca5805"
     end
     on_intel do
       url "https://github.com/Dvorinka/kern/releases/download/v#{version}/kern-v#{version}-darwin-amd64.tar.gz"
-      sha256 "80b5c31a02f4ffd8e1b51a8981740fc8bd856486cf707bbdf858b35d55702a2a"
+      sha256 "b73bde3c96712ce41c903657ad0a69b7640e9bb41f4d5e976b9900d45941c739"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/Dvorinka/kern/releases/download/v#{version}/kern-v#{version}-linux-arm64.tar.gz"
-      sha256 "b9f2716080458d7f637819e6f0a118808b91310bba4267f1a9a197f7f89d270c"
+      sha256 "bedb635fba9f8d7b70a31c804a07b051a784f652799357664cf90fe779d95a26"
     end
     on_intel do
       url "https://github.com/Dvorinka/kern/releases/download/v#{version}/kern-v#{version}-linux-amd64.tar.gz"
-      sha256 "18c3ba1672cdc740bd225cc96c9e173e021e77882fdebd8ca4858f7653d39d7e"
+      sha256 "c8023c9fcc48226e8c3a2a74d0a75a2d500e6fb2b001a9337b53158f68276aec"
     end
   end
 
