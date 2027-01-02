@@ -3,28 +3,28 @@
 class Kern < Formula
   desc "KERN — self-hosted GitHub Actions-compatible CI control plane and CLI"
   homepage "https://github.com/Dvorinka/kern"
-  version "1.5.0"
+  version "1.6.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/Dvorinka/kern/releases/download/v#{version}/kern-v#{version}-darwin-arm64.tar.gz"
-      sha256 "e1999a6a17a4ee20bc1ddfce2856d5a19341ddb64bf232316ce9b3b09a5261eb"
+      sha256 "3b503ae49344a84da6306f90ff93afaa3a6f883345d08b3d5376a2d2a5fb12fa"
     end
     on_intel do
       url "https://github.com/Dvorinka/kern/releases/download/v#{version}/kern-v#{version}-darwin-amd64.tar.gz"
-      sha256 "245bb00f8d2ca622daceb143fc1fd3df7098a8d1e8b6700b0580c8be44502dd1"
+      sha256 "1daa287fffda32e1220725cb2cbfb45479f0f2df46cb8c79641a47989868efbb"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/Dvorinka/kern/releases/download/v#{version}/kern-v#{version}-linux-arm64.tar.gz"
-      sha256 "33837a68315a5f78e71401c5cf7d4c9c4ac25aaee1c285c20ac8ecf9223e949d"
+      sha256 "02aeb69d06c559196e2e86f3766c28bf4ee8e8246d1dc1016d1f2d96be6b1aba"
     end
     on_intel do
       url "https://github.com/Dvorinka/kern/releases/download/v#{version}/kern-v#{version}-linux-amd64.tar.gz"
-      sha256 "84497ef1b4c212b5968da718adcb34d60065e6e63d04e5feceb02a7dc90f8676"
+      sha256 "a29f6e279d177d8e17f726421a6feb17cefcdf8e2d54f0aae20f3da278ad959a"
     end
   end
 
